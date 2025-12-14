@@ -1,0 +1,83 @@
+.languageToggle {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  padding: 8px 16px;
+  background: rgba(0, 102, 204, 0.1);
+  border-radius: 20px;
+  border: 1px solid rgba(0, 102, 204, 0.3);
+}
+
+.langBtn {
+  padding: 6px 14px;
+  border: 1px solid transparent;
+  border-radius: 16px;
+  background: transparent;
+  color: #b3d9ff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.langBtn:hover {
+  background: rgba(0, 102, 204, 0.2);
+  color: #ffffff;
+}
+
+.langBtn.active {
+  background: rgba(0, 102, 204, 0.4);
+  color: #ffffff;
+  border-color: #0066cc;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .languageToggle {
+    padding: 6px 12px;
+    gap: 6px;
+  }
+
+  .langBtn {
+    padding: 5px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .languageToggle {
+    padding: 5px 10px;
+    gap: 4px;
+    border-radius: 16px;
+  }
+
+  .langBtn {
+    padding: 4px 10px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .languageToggle {
+    padding: 4px 8px;
+    gap: 3px;
+  }
+
+  .langBtn {
+    padding: 3px 8px;
+    font-size: 10px;
+  }
+}
+
+@media (max-width: 360px) {
+  .languageToggle {
+    padding: 3px 6px;
+    gap: 2px;
+  }
+
+  .langBtn {
+    padding: 2px 6px;
+    font-size: 9px;
+  }
+}
